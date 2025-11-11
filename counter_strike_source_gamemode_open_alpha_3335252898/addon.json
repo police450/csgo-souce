@@ -1,0 +1,11 @@
+{
+  "title": "Counter-Strike: Source Gamemode [Open Alpha]",
+  "type": "gamemode",
+  "tags": [
+    "movie",
+    "realism"
+  ],
+  "ignore": [
+    "weapon_hl2_custom_*"
+  ]
+}

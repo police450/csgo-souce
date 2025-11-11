@@ -1,0 +1,8 @@
+"Counter-Strike: Souce"
+{
+	"base"		    "sandbox"
+	"title"		    "Counter-Strike: Souce"
+	"category"	    "other"
+	"menusystem"	"1"
+	"workshopid"	"3335252898"
+}
